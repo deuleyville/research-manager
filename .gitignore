@@ -1,0 +1,15 @@
+# Obsidian workspace files
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Orchestrator transient working directory
+research/sources/_proc/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
